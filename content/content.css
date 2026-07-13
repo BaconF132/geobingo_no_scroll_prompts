@@ -1,0 +1,8 @@
+html[data-geobingo-full-list] ul.menu ul.overflow-auto.max-h-96 {
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+html[data-geobingo-full-list] ul.menu {
+  max-height: none !important;
+}

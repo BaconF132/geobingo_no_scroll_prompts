@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #f8f8f8;
+}
+
+main {
+  width: 280px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.toggle-row input {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: #666;
+  line-height: 1.4;
+}

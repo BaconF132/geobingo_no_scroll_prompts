@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "GeoBingo Full Word List",
+  "version": "1.0.0",
+  "description": "Show the full in-game bingo word list on GeoBingo.io without vertical scrolling.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://geobingo.io/*",
+    "https://*.geobingo.io/*",
+    "http://localhost:3000/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://geobingo.io/*",
+        "https://*.geobingo.io/*",
+        "http://localhost:3000/*"
+      ],
+      "js": ["content/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "geobingo-full-list@local.dev",
+      "strict_min_version": "109.0"
+    }
+  }
+}
